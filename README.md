@@ -1,4 +1,4 @@
-## 🧠 Arquitectura
+## Arquitectura Base
 
 El proyecto está basado en una **arquitectura hexagonal (Ports & Adapters)**, que permite desacoplar la lógica de negocio de las tecnologías externas como la base de datos y el framework web.
 
@@ -28,31 +28,31 @@ Usuario → Servlet → Caso de uso → Puerto → Adapter → Base de datos →
 
 ---
 
-## 🧪 Evidencias de funcionamiento
+## Evidencias de funcionamiento
 
 El sistema fue probado directamente desde el navegador.
 
-### ✔ Caso exitoso (consulta válida)
+### Caso exitoso (consulta válida)
 
 http://localhost:8080/tol-pagos/estado-cuenta?codigo=12345&documento=10001
 
-📸 Evidencia:
+Evidencia:
 
 ![Respuesta correcta](docs/funcionamiento-ok.png)
 
 ---
 
-### ❌ Caso con error (datos inválidos o vacíos)
+### Caso con error (datos inválidos o vacíos)
 
 http://localhost:8080/tol-pagos/estado-cuenta?codigo=&documento=1000
 
-📸 Evidencia:
+Evidencia:
 
 ![Respuesta con error](docs/funcionamiento-error.png)
 
 ---
 
-## 📌 Notas de ejecución
+## Notas de ejecución
 
 - El servicio responde en formato JSON.
 - Se valida la información de entrada (código y documento).
